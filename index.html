@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://kit.fontawesome.com/3f1c665b5c.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-dark position-fixed top-0 z-3" style="width: 100%;">
+    <div class="container-fluid">
+      <a class="navbar-brand text-light" href="#"><i class="fa-brands fa-bootstrap"></i> Bootstrap</a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex justify-content-end w-100">
+          <li class="nav-item">
+            <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled text-light" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <div class="container-fluid bg-dark d-flex mt-5 pt-5 flex-wrap flex-lg-nowrap" style="width:100%; height:600px;">
+    <div class="p-5">
+      <h1 class="text-light">Become a <span class="text-warning">Web Developer</span></h1>
+      <h4 class="text-light">Mobile first, Responsive design</h4>
+      <p class="text-light">I will create a mobile first responsive website using Bootstrap</p>
+      <button type="button" class="btn btn-danger">Get Started</button>
+    </div>
+    <div class="p-5">
+      <img src="./Images/work flow.png" alt="picture1" class="img-fluid" width="500" height="auto">
+    </div>
+  </div>
+
+  <!-- FORM  -->
+  <form class="d-flex p-5 justify-content-center align-items-center flex-wrap flex-lg-nowrap gap-2">
+    <h4>Sign up to know more details</h4>
+    <input class="form-control me-2" type="email" placeholder="Enter your email" aria-label="Email">
+    <button class="btn btn-outline-success" type="submit">Submit</button>
+  </form>
+
+
+  <!-- CARDS -->
+  <div class="p-5 d-flex justify-content-center gap-5 flex-wrap flex-lg-nowrap">
+    <div class="card text-center p-4 bg-dark text-light">
+      <div class="card-body">
+        <i class="fa-solid fa-laptop fs-2 mb-2"></i>
+        <h4>Web Design</h4>
+        <p>We can reduce the CSS styles using Bootstrap and easily design responsive websites.</p>
+        <a href="#" class="btn btn-primary">Learn More</a>
+      </div>
+    </div>
+
+    <div class="card text-center p-4 bg-dark text-light">
+      <div class="card-body">
+        <i class="fa-solid fa-user fs-2 mb-2"></i>
+        <h4>Web Development</h4>
+        <p>Develop dynamic websites efficiently using Bootstrap’s responsive grid system.</p>
+        <a href="#" class="btn btn-primary">Learn More</a>
+      </div>
+    </div>
+
+    <div class="card text-center p-4 bg-dark text-light">
+      <div class="card-body">
+        <i class="fa-solid fa-user-group fs-2 mb-2"></i>
+        <h4>Software Design</h4>
+        <p>Design scalable software UIs with minimal effort using Bootstrap components.</p>
+        <a href="#" class="btn btn-primary">Learn More</a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- PARA  -->
+  <div class="container-fluid p-5 d-flex justify-content-between flex-wrap flex-lg-nowrap">
+    <div class="p-sm-0 p-lg-5">
+      <img src="./Images/work flow2.jpg" alt="image2" width="300" height="200">
+    </div>
+    <div class="p-sm-0 lg-5">
+      <h4>Learn the basics</h4>
+      <p>Web development is the building and maintenance of websites; it’s the work that happens behind the scenes to
+        make a website look great, work fast and perform well with a seamless user experience. Web development skills
+        are in high demand worldwide and well paid too – making development a great career option. It is one of the
+        easiest accessible higher paid fields as you do not need a traditional university degree to become qualified.
+      </p>
+      <button type="button" class="btn btn-danger">Read me</button>
+    </div>
+  </div>
+
+
+  <!-- CARDS  -->
+  <div class="container-fluid p-2 bg-primary text-light text-center">
+    <h1>Our Interaction</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit debitis et maiores accusantium veniam
+      assumenda aliquam fugit eum dignissimos nihil mollitia asperiores suscipit libero, vel expedita quod illo
+      perspiciatis qui.</p>
+
+    <div class="container-fluid d-flex justify-content-center flex-wrap flex-lg-nowrap">
+      <div class="card-body border border-5 rounded bg-light text-dark border-secondary">
+        <img src="./Images/person1.jpg" alt="image1" width="150" height="150" class="rounded-circle">
+        <h4>Neha</h4>
+        <p class="p-3">This is a wider card with supporting text below as a natural lead-in to additional content. This
+          content is a
+          little bit longer.</p>
+
+        <i class="fa-brands fa-facebook fs-3 m-2"></i>
+        <i class="fa-brands fa-instagram fs-3 m-2"></i>
+        <i class="fa-brands fa-twitter fs-3 m-2"></i>
+        <i class="fa-brands fa-github fs-3 m-2"></i>
+      </div>
+      <div class="card-body border border-5 rounded bg-light text-dark border-secondary">
+        <img src="./Images/person2.jpg" alt="image2" width="150" height="150" class="rounded-circle">
+        <h4>Ron</h4>
+        <p class="p-3">This is a wider card with supporting text below as a natural lead-in to additional content. This
+          content is a
+          little bit longer.</p>
+
+        <i class="fa-brands fa-facebook fs-3 m-2"></i>
+        <i class="fa-brands fa-instagram fs-3 m-2"></i>
+        <i class="fa-brands fa-twitter fs-3 m-2"></i>
+        <i class="fa-brands fa-github fs-3 m-2"></i>
+      </div>
+      <div class="card-body border border-5 rounded bg-light text-dark border-secondary">
+        <img src="./Images/person3.jpg" alt="image3" width="150" height="150" class="rounded-circle">
+        <h4>Mike</h4>
+        <p class="p-3">This is a wider card with supporting text below as a natural lead-in to additional content. This
+          content is a
+          little bit longer.</p>
+
+        <i class="fa-brands fa-facebook fs-3 m-2"></i>
+        <i class="fa-brands fa-instagram fs-3 m-2"></i>
+        <i class="fa-brands fa-twitter fs-3 m-2"></i>
+        <i class="fa-brands fa-github fs-3 m-2"></i>
+      </div>
+      <div class="card-body border border-5 rounded bg-light text-dark border-secondary">
+        <img src="./Images/person4.jpeg" alt="image4" width="150" height="150" class="rounded-circle">
+        <h4>Nova</h4>
+        <p class="p-3">This is a wider card with supporting text below as a natural lead-in to additional content. This
+          content is a
+          little bit longer.</p>
+
+        <i class="fa-brands fa-facebook fs-3 m-2"></i>
+        <i class="fa-brands fa-instagram fs-3 m-2"></i>
+        <i class="fa-brands fa-twitter fs-3 m-2"></i>
+        <i class="fa-brands fa-github fs-3 m-2"></i>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- footer  -->
+
+  <div class="container-fluid p-5  text-center">
+    <i class="fa-brands fa-facebook m-2"></i>
+    <i class="fa-brands fa-instagram m-2"></i>
+    <i class="fa-brands fa-google m-2"></i>
+    <i class="fa-brands fa-twitter m-2"></i>
+    <i class="fa-brands fa-linkedin-in m-2"></i>
+    <i class="fa-brands fa-github m-2"></i>
+
+    <form class="container d-flex p-5 justify-content-center align-items-center flex-wrap flex-lg-nowrap gap-2">
+      <p class="m-0"><strong>Sign up to know more details</strong></p>
+      <input class="form-control me-2 " type="search" placeholder="Search" style="width: 50%;" aria-label="search">
+      <button class="btn btn-outline-success"  type="submit">Submit</button>
+    </form>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure blanditiis minima tempore dicta eveniet asperiores
+      veritatis consequatur quod? Possimus, excepturi vero. Ea amet placeat nostrum voluptate, laudantium obcaecati
+      voluptatum nemo!</p>
+
+      <div class="container  d-flex flex-wrap flex-lg-nowrap">
+        <div class="card-body">
+      <h5>SHOPPING ONLINE</h5>
+      <ul class="list-inline">
+        <li><a href="">Frequently asked questions</a></li>
+        <li><a href="">where we deliver?</a></li>
+        <li><a href="">delivery</a></li>
+        <li><a href="">pricing</a></li>
+      </ul>
+        </div>
+        <div class="card-body">
+          <h5>GIFT CARDS</h5>
+          <ul class="list-inline">
+        <li><a href="">Frequently asked questions</a></li>
+        <li><a href="">delivery and payment</a></li>
+        <li><a href="">activate the cards</a></li>
+        <li><a href="">rules</a></li>
+      </ul>
+        </div>
+        <div class="card-body">
+          <h5>COMPANY</h5>
+          <ul class="list-inline">
+        <li><a href="">buy a gift card</a></li>
+        <li><a href="">our history</a></li>
+        <li><a href="">return me</a></li>
+        <li><a href="">contact</a></li>
+      </ul>
+        </div>
+        <div class="card-body">
+          <h5>DIAMOND CLUB</h5>
+          <ul class="list-inline">
+        <li><a href="">about program</a></li>
+        <li><a href="">registration</a></li>
+        <li><a href="">application</a></li>
+        <li><a href="">rules</a></li>
+      </ul>
+          
+        </div>
+
+      </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+    integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">
+    </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+    integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous">
+    </script>
+</body>
+
+</html>
